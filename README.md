@@ -4,7 +4,7 @@
 
 当前正式版本：**BLF_PPT v1.3.0**（Git Tag：`v1.3.0`）。主要流程包括逐轮需求澄清、内容与视觉方案批准、逐页素材选择、生图样张确认、完整草稿审阅和最终质量检查；具体规则以 Skill 文件为准。
 
-v1.3.0 帮助听众只读幻灯片就能看懂研究问题、方法选择和证据支持的结论。演讲者备注或讲稿仅在你明确要求时撰写。[查看本次更新说明](https://github.com/bu-luo-fen/blf-ppt/releases/tag/v1.3.0)
+v1.3.0 优化了文献汇报background部分的设计，丰富了单页ppt的信息密度。[查看本次更新说明](https://github.com/bu-luo-fen/blf-ppt/releases/tag/v1.3.0)
 
 ## 安装
 
